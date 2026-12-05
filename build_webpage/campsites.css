@@ -9,6 +9,10 @@ html, body {
   width: 100%;
 }
 
+.extra-marker i {
+  font-size:14px
+}
+
 /* CampsiteHouseMarker */
 .fa-campground-home:before {
   font-size: 10px;

@@ -1,25 +1,33 @@
 /*
  * Marker definitions.
  */
-var TentMarker = L.ExtraMarkers.icon({
-	icon: 'fa-campground',
-	markerColor: 'blue',
-	shape: 'circle',
-	prefix: 'fas'
+import { Icon as ExtraIcon, PinCircleBorder} from "leaflet-extra-markers";
+
+var TentMarker = new ExtraIcon({
+	accentColor: "#305c9a",
+	color: "#1b75bb",
+	contentHtml: '<i class="fas fa-campground"></i>',
+	scale: 1,
+	svg: PinCircleBorder,
+	shadow: "ellipse"
 });
 
-var HouseMarker = L.ExtraMarkers.icon({
-	icon: 'fa-home',
-	markerColor: 'blue',
-	shape: 'circle',
-	prefix: 'fas'
+var HouseMarker = new ExtraIcon({
+	accentColor: "#305c9a",
+	color: "#1b75bb",
+	contentHtml: '<i class="fas fa-home"></i>',
+	scale: 1,
+	svg: PinCircleBorder,
+	shadow: "ellipse"
 });
 
-var CampsiteHouseMarker = L.ExtraMarkers.icon({
-	icon: 'fa-campground-home',
-	markerColor: 'blue',
-	shape: 'circle',
-	prefix: 'fas'
+var CampsiteHouseMarker = new ExtraIcon({
+	accentColor: "#305c9a",
+	color: "#1b75bb",
+	contentHtml: '<i class="fas fa-campground-home"></i>',
+	scale: 1,
+	svg: PinCircleBorder,
+	shadow: "ellipse"
 });
 
 

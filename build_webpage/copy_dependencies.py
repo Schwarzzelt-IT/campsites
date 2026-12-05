@@ -12,14 +12,10 @@ shutil.copytree("node_modules/leaflet/dist/", "webpage/leaflet/")
 shutil.copytree("node_modules/leaflet-ajax/dist/", "webpage/leaflet-ajax/")
 
 # Leaflet-extra-markers
-shutil.copytree(
-    "node_modules/leaflet-extra-markers/dist/", "webpage/leaflet-extra-markers/"
-)
+shutil.copytree("node_modules/leaflet-extra-markers/src/", "webpage/leaflet-extra-markers/")
 
 # Fontawesome
-shutil.copytree(
-    "node_modules/@fortawesome/fontawesome-free/css/", "webpage/fontawesome/css/"
-)
+shutil.copytree("node_modules/@fortawesome/fontawesome-free/css/", "webpage/fontawesome/css/")
 shutil.copytree(
     "node_modules/@fortawesome/fontawesome-free/webfonts/",
     "webpage/fontawesome/webfonts/",
