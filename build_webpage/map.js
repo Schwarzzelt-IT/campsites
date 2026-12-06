@@ -9,7 +9,7 @@ var TentMarker = new ExtraIcon({
 	contentHtml: '<i class="fas fa-campground"></i>',
 	scale: 1,
 	svg: PinCircleBorder,
-	shadow: "ellipse"
+	shadow: "cast"
 });
 
 var HouseMarker = new ExtraIcon({
@@ -18,7 +18,7 @@ var HouseMarker = new ExtraIcon({
 	contentHtml: '<i class="fas fa-home"></i>',
 	scale: 1,
 	svg: PinCircleBorder,
-	shadow: "ellipse"
+	shadow: "cast"
 });
 
 var CampsiteHouseMarker = new ExtraIcon({
@@ -27,7 +27,7 @@ var CampsiteHouseMarker = new ExtraIcon({
 	contentHtml: '<i class="fas fa-campground-home"></i>',
 	scale: 1,
 	svg: PinCircleBorder,
-	shadow: "ellipse"
+	shadow: "cast"
 });
 
 
